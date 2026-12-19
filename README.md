@@ -1,5 +1,8 @@
 # Indian Music Genre Classification (MLProject)
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Salil2005/MLProject/blob/main/MLProject.ipynb)
+[![View in nbviewer](https://img.shields.io/badge/render-nbviewer-orange.svg)](https://nbviewer.org/github/Salil2005/MLProject/blob/main/MLProject.ipynb)
+
 A deep learning project that classifies Indian music into five genres using Mel spectrograms and a Convolutional Neural Network (CNN) built with TensorFlow/Keras and `librosa`.
 
 ## Genres
